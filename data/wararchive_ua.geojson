@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.778134,
+     48.114015
+    ]
+   },
+   "properties": {
+    "post_id": 39714,
+    "post_date": "2026-11-30 08:51",
+    "date": "~11.2026",
+    "unit": "🇺🇦1 КНГУ,🇺🇦12 БрСпП «Азов», 🇺🇦 425 ОШП «Скеля»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.181093,
      48.403865
     ]
