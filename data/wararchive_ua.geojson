@@ -6,6 +6,70 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.690895,
+     48.055344
+    ]
+   },
+   "properties": {
+    "post_id": 39727,
+    "post_date": "2026-12-02 08:04",
+    "date": "19.10.2014",
+    "unit": "Бат «ОУН», 🇺🇦ДУК «Правий сектор», 95 ОАеМБр, 93 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.689685,
+     48.055966
+    ]
+   },
+   "properties": {
+    "post_id": 39727,
+    "post_date": "2026-12-02 08:04",
+    "date": "19.10.2014",
+    "unit": "Бат «ОУН», 🇺🇦ДУК «Правий сектор», 95 ОАеМБр, 93 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.689269,
+     48.056079
+    ]
+   },
+   "properties": {
+    "post_id": 39727,
+    "post_date": "2026-12-02 08:04",
+    "date": "19.10.2014",
+    "unit": "Бат «ОУН», 🇺🇦ДУК «Правий сектор», 95 ОАеМБр, 93 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.688352,
+     48.056398
+    ]
+   },
+   "properties": {
+    "post_id": 39727,
+    "post_date": "2026-12-02 08:04",
+    "date": "19.10.2014",
+    "unit": "Бат «ОУН», 🇺🇦ДУК «Правий сектор», 95 ОАеМБр, 93 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.744072,
      48.069036
     ]
