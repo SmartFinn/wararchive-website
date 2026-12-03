@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     34.897371,
+     51.304362
+    ]
+   },
+   "properties": {
+    "post_id": 39739,
+    "post_date": "2026-12-03 18:49",
+    "date": "~25.11.2026",
+    "unit": "🇺🇦 8 КДШВ, 🦂 19 РБр «Свята Варвара»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.18679,
      48.406692
     ]
