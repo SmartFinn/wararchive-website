@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.859844,
+     48.195023
+    ]
+   },
+   "properties": {
+    "post_id": 39777,
+    "post_date": "2026-12-07 20:48",
+    "date": "~04.2026",
+    "unit": "⚔️ 59 ОШБр БпС, СШБ «Шквал»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      33.36144,
      46.73764
     ]
