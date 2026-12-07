@@ -6,6 +6,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.344104,
+     47.604875
+    ]
+   },
+   "properties": {
+    "post_id": 39771,
+    "post_date": "2026-12-07 13:20",
+    "date": "~04.12.2026",
+    "unit": "💟 7 КДШВ, 🩷 237 ОББпС “Apachi”"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.391029,
+     47.612535
+    ]
+   },
+   "properties": {
+    "post_id": 39771,
+    "post_date": "2026-12-07 13:20",
+    "date": "~04.12.2026",
+    "unit": "💟 7 КДШВ, 🩷 237 ОББпС “Apachi”"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      36.834502,
      47.833816
     ]
