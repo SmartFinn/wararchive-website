@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.847503,
+     48.394522
+    ]
+   },
+   "properties": {
+    "post_id": 39782,
+    "post_date": "2026-12-08 08:02",
+    "date": "~10.2024",
+    "unit": "😚 101 ОБрО ГШ, 🇺🇦 4 БО"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      36.859844,
      48.195023
     ]
