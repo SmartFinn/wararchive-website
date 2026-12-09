@@ -6,6 +6,102 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.599045,
+     49.722362
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.597945,
+     49.730933
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.605675,
+     49.721739
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.590505,
+     49.722995
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.604104,
+     49.723304
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.605273,
+     49.72389
+    ]
+   },
+   "properties": {
+    "post_id": 39799,
+    "post_date": "2026-12-09 08:00",
+    "date": "11.2026",
+    "unit": "😚 101 ОБрО ГШ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      33.353393,
      46.741734
     ]
