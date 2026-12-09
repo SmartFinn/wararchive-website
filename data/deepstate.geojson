@@ -6616,23 +6616,18 @@
               0
             ],
             [
-              36.7871909,
-              48.0882579,
+              36.7974048,
+              48.0887166,
               0
             ],
             [
-              36.7691679,
-              48.086121,
+              36.7986937,
+              48.0752834,
               0
             ],
             [
-              36.7692451,
-              48.0780814,
-              0
-            ],
-            [
-              36.7754641,
-              48.0687027,
+              36.7788973,
+              48.0617622,
               0
             ],
             [
@@ -9478,7 +9473,7 @@
         ]
       },
       "properties": {
-        "name": "Статус невідоми�� /// Unknown status /// geoJSON.status.unknown\n",
+        "name": "Статус невідомий /// Unknown status /// geoJSON.status.unknown\n",
         "stroke-opacity": 1,
         "stroke": "#bcaaa4",
         "stroke-width": 1.2,
@@ -45656,7 +45651,7 @@
       },
       "properties": {
         "name": "Звільнено 26.06 /// Liberated 26.06 /// geoJSON.status.dismissed_at {{at:26.06}}",
-        "description": "26.06 зведення ГШ: \"За підтримки армійської авіації ворог намагався відновити контроль над населеним пунктом Потьомкіне, успіху не мав, відійшов.\"<br><br>/// 26.06 GS: \"With the support of army aircraft, the enemy tried to regain control of the settlement of Potemkin, was unsuccessful, withdrew.\"<br><br>/// geoJSON.descriptions.#22",
+        "description": "26.06 зведення ГШ: \"За підтримки армійської авіації ворог намагався відновити контроль над населеним пунктом Потьомкіне, успіху не мав, від��йшов.\"<br><br>/// 26.06 GS: \"With the support of army aircraft, the enemy tried to regain control of the settlement of Potemkin, was unsuccessful, withdrew.\"<br><br>/// geoJSON.descriptions.#22",
         "stroke-opacity": 1,
         "stroke": "#0f9d58",
         "stroke-width": 2,
@@ -53695,7 +53690,7 @@
         ]
       },
       "properties": {
-        "name": "Звільнено /// Liberated /// geoJSON.status.dismissed",
+        "name": "Звільн��но /// Liberated /// geoJSON.status.dismissed",
         "description": "з 02.10<br>///<br>since 02.10<br>/// geoJSON.descriptions.#28",
         "stroke-opacity": 1,
         "stroke": "#0f9d58",
@@ -61813,8 +61808,13 @@
               0
             ],
             [
-              36.7754641,
-              48.0687027,
+              36.7788973,
+              48.0617622,
+              0
+            ],
+            [
+              36.7986937,
+              48.0752834,
               0
             ],
             [
