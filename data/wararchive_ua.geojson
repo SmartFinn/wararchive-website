@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.397979,
+     50.297725
+    ]
+   },
+   "properties": {
+    "post_id": 39813,
+    "post_date": "2026-12-10 08:04",
+    "date": "12.2026",
+    "unit": "⚡️ ПС ЗСУ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      33.47227,
      46.79691
     ]
