@@ -38,22 +38,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     33.47227,
-     46.79691
-    ]
-   },
-   "properties": {
-    "post_id": 39808,
-    "post_date": "2026-12-09 16:08",
-    "date": "~18.10.2026",
-    "unit": "?"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      39.23629,
      45.20185
     ]
@@ -184669,7 +184653,7 @@
    "properties": {
     "post_id": 13484,
     "post_date": "2024-04-09 07:33",
-    "date": "~08.04.2022",
+    "date": "~28.03.2022",
     "unit": "ОЗСП \"Азов\""
    }
   },
