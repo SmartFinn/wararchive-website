@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.930824,
+     48.613399
+    ]
+   },
+   "properties": {
+    "post_id": 39841,
+    "post_date": "2026-12-11 18:24",
+    "date": "03.2023",
+    "unit": "🦉  ДАД ГУР МОУ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.658349,
      47.09582
     ]
