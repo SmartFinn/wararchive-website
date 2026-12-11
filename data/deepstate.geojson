@@ -10947,33 +10947,23 @@
               0
             ],
             [
-              37.1396631,
-              48.3993265,
+              37.1273493,
+              48.4000823,
               0
             ],
             [
-              37.1448934,
-              48.4026023,
+              37.1325392,
+              48.4090702,
               0
             ],
             [
-              37.165343,
-              48.4076104,
+              37.1377695,
+              48.412972,
               0
             ],
             [
-              37.1758533,
-              48.4086195,
-              0
-            ],
-            [
-              37.1774375,
-              48.4120215,
-              0
-            ],
-            [
-              37.1739323,
-              48.4130998,
+              37.1694691,
+              48.414638,
               0
             ],
             [
@@ -30640,33 +30630,23 @@
               0
             ],
             [
-              37.1739323,
-              48.4130998,
+              37.1694691,
+              48.414638,
               0
             ],
             [
-              37.1774375,
-              48.4120215,
+              37.1377695,
+              48.412972,
               0
             ],
             [
-              37.1758533,
-              48.4086195,
+              37.1325392,
+              48.4090702,
               0
             ],
             [
-              37.165343,
-              48.4076104,
-              0
-            ],
-            [
-              37.1448934,
-              48.4026023,
-              0
-            ],
-            [
-              37.1396631,
-              48.3993265,
+              37.1273493,
+              48.4000823,
               0
             ],
             [
@@ -45651,7 +45631,7 @@
       },
       "properties": {
         "name": "Звільнено 26.06 /// Liberated 26.06 /// geoJSON.status.dismissed_at {{at:26.06}}",
-        "description": "26.06 зведення ГШ: \"За підтримки армійської авіації ворог намагався відновити контроль над населеним пунктом Потьомкіне, успіху не мав, від��йшов.\"<br><br>/// 26.06 GS: \"With the support of army aircraft, the enemy tried to regain control of the settlement of Potemkin, was unsuccessful, withdrew.\"<br><br>/// geoJSON.descriptions.#22",
+        "description": "26.06 зведення ГШ: \"За підтримки армійської авіації ворог намагався відновити контроль над населеним пунктом Потьомкіне, успіху не мав, відійшов.\"<br><br>/// 26.06 GS: \"With the support of army aircraft, the enemy tried to regain control of the settlement of Potemkin, was unsuccessful, withdrew.\"<br><br>/// geoJSON.descriptions.#22",
         "stroke-opacity": 1,
         "stroke": "#0f9d58",
         "stroke-width": 2,
@@ -53690,7 +53670,7 @@
         ]
       },
       "properties": {
-        "name": "Звільн��но /// Liberated /// geoJSON.status.dismissed",
+        "name": "Звільнено /// Liberated /// geoJSON.status.dismissed",
         "description": "з 02.10<br>///<br>since 02.10<br>/// geoJSON.descriptions.#28",
         "stroke-opacity": 1,
         "stroke": "#0f9d58",
