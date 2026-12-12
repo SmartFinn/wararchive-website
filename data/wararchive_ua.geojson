@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.348865,
+     47.7363
+    ]
+   },
+   "properties": {
+    "post_id": 39853,
+    "post_date": "2026-12-12 16:24",
+    "date": "10.2026",
+    "unit": "🇺🇦 8 КДШВ, 💔 82 ОДШБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.385702,
      48.332129
     ]
