@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.648746,
+     47.122771
+    ]
+   },
+   "properties": {
+    "post_id": 39857,
+    "post_date": "2026-12-12 18:50",
+    "date": "~03.2022",
+    "unit": "👍 НМ ДНР, СпН"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.176983,
      47.987994
     ]
