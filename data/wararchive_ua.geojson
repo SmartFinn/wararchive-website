@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.621488,
+     47.141323
+    ]
+   },
+   "properties": {
+    "post_id": 39867,
+    "post_date": "2026-12-13 13:36",
+    "date": "~12.12.2026",
+    "unit": "6 батальйон, 414 ОБрУБАС «Птахи Мадяра»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.648746,
      47.122771
     ]
