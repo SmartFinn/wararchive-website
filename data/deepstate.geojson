@@ -183,8 +183,8 @@
               0
             ],
             [
-              37.7317516,
-              48.5024595,
+              37.7219669,
+              48.506554,
               0
             ],
             [
@@ -11197,13 +11197,13 @@
               0
             ],
             [
-              37.7142648,
-              48.4900515,
+              37.7097158,
+              48.4935213,
               0
             ],
             [
-              37.7317516,
-              48.5024595,
+              37.7219669,
+              48.506554,
               0
             ],
             [
@@ -30340,13 +30340,13 @@
               0
             ],
             [
-              37.7317516,
-              48.5024595,
+              37.7219669,
+              48.506554,
               0
             ],
             [
-              37.7142648,
-              48.4900515,
+              37.7097158,
+              48.4935213,
               0
             ],
             [
@@ -41652,7 +41652,7 @@
       },
       "properties": {
         "name": "Звільнено /// Liberated /// geoJSON.status.dismissed",
-        "description": "01.04 Голова Сумської ОДА повідомляє, що південна частина Тростянецької та Краснопільська ОТГ звільнена.<br>///<br>01.04 The head of the Sumy regional state administration reported that the southern part of Trostyanets AH and the entire Krasnopillya AH are liberated<br>/// geoJSON.descriptions.#10",
+        "description": "01.04 ��олова Сумської ОДА повідомляє, що південна частина Тростянецької та Краснопільська ОТГ звільнена.<br>///<br>01.04 The head of the Sumy regional state administration reported that the southern part of Trostyanets AH and the entire Krasnopillya AH are liberated<br>/// geoJSON.descriptions.#10",
         "stroke-opacity": 1,
         "stroke": "#0f9d58",
         "stroke-width": 2,
