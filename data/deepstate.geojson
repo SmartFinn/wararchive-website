@@ -12229,12 +12229,12 @@
         ]
       },
       "properties": {
-        "name": "Окуповано /// Occupied /// geoJSON.status.occupied",
+        "name": "Звільнено /// Liberated /// geoJSON.status.dismissed\n",
         "stroke-opacity": 1,
-        "stroke": "#a52714",
+        "stroke": "#0288d1",
         "stroke-width": 2,
         "fill-opacity": 0.30196078431372547,
-        "fill": "#a52714"
+        "fill": "#0288d1"
       }
     },
     {
