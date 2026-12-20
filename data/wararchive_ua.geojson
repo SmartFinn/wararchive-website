@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.933166,
+     48.609154
+    ]
+   },
+   "properties": {
+    "post_id": 39987,
+    "post_date": "2026-12-20 08:01",
+    "date": "~03.2023",
+    "unit": "🗡67 ОМБр, 1 ОМБ «Вовки Давінчі»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.662273,
      48.54377
     ]
