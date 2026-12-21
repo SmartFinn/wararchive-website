@@ -6,6 +6,54 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     34.284929,
+     51.28287
+    ]
+   },
+   "properties": {
+    "post_id": 39995,
+    "post_date": "2026-12-21 08:02",
+    "date": "08.2024",
+    "unit": "?"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.275627,
+     51.281776
+    ]
+   },
+   "properties": {
+    "post_id": 39995,
+    "post_date": "2026-12-21 08:02",
+    "date": "08.2024",
+    "unit": "?"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.285401,
+     51.269831
+    ]
+   },
+   "properties": {
+    "post_id": 39995,
+    "post_date": "2026-12-21 08:02",
+    "date": "08.2024",
+    "unit": "?"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.933166,
      48.609154
     ]
