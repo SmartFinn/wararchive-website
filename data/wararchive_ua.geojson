@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     30.266519,
+     50.576158
+    ]
+   },
+   "properties": {
+    "post_id": 40011,
+    "post_date": "2026-12-22 08:01",
+    "date": "03.03.2022",
+    "unit": "🇷🇺 604 ЦСН «Витязь» x 😇 114 ОБрТрО"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      34.284929,
      51.28287
     ]
