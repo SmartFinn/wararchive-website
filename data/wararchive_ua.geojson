@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     35.309029,
+     47.638234
+    ]
+   },
+   "properties": {
+    "post_id": 40060,
+    "post_date": "2026-12-25 19:57",
+    "date": "~02.2026",
+    "unit": "🦉 ГУР МО,🦉 «СП Тимура»,☠️РДК"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.150715,
      48.422598
     ]
