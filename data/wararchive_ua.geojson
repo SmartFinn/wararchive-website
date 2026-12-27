@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     30.210096,
+     50.562966
+    ]
+   },
+   "properties": {
+    "post_id": 40073,
+    "post_date": "2026-12-27 08:04",
+    "date": "25.02.2022",
+    "unit": "🤍 80 ОДШБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      30.263772,
      50.572956
     ]
