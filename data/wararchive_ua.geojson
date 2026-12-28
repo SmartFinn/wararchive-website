@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     38.08345,
+     48.875112
+    ]
+   },
+   "properties": {
+    "post_id": 40092,
+    "post_date": "2026-12-28 09:40",
+    "date": "~12.2026",
+    "unit": "🇺🇦 ССО ЗСУ, 🇺🇦 3 ОПСпП, «Баліста»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -82.334452,
      23.144245
     ]
