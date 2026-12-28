@@ -6,6 +6,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     35.369825,
+     47.5082
+    ]
+   },
+   "properties": {
+    "post_id": 40106,
+    "post_date": "2026-12-28 20:25",
+    "date": "~12.2026",
+    "unit": "ПС ЗСУ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.350997,
+     47.498537
+    ]
+   },
+   "properties": {
+    "post_id": 40106,
+    "post_date": "2026-12-28 20:25",
+    "date": "~12.2026",
+    "unit": "ПС ЗСУ"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.738737,
      48.502256
     ]
