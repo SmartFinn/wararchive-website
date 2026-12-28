@@ -6,6 +6,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.738737,
+     48.502256
+    ]
+   },
+   "properties": {
+    "post_id": 40094,
+    "post_date": "2026-12-28 11:03",
+    "date": "~08.2026",
+    "unit": "28 ОМБр, ПС ЗСУ та ГУР МО, СП «Шаман»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.754646,
+     48.495189
+    ]
+   },
+   "properties": {
+    "post_id": 40094,
+    "post_date": "2026-12-28 11:03",
+    "date": "~08.2026",
+    "unit": "28 ОМБр, ПС ЗСУ та ГУР МО, СП «Шаман»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      38.08345,
      48.875112
     ]
