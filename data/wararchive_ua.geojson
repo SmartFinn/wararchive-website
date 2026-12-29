@@ -6,6 +6,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.0474347,
+     48.26808
+    ]
+   },
+   "properties": {
+    "post_id": 40111,
+    "post_date": "2026-12-29 09:28",
+    "date": "~28.12.2026",
+    "unit": "152 ОЄБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.076398,
+     48.266055
+    ]
+   },
+   "properties": {
+    "post_id": 40111,
+    "post_date": "2026-12-29 09:28",
+    "date": "~28.12.2026",
+    "unit": "152 ОЄБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      35.369825,
      47.5082
     ]
