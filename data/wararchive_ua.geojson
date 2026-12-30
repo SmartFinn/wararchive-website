@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.269211,
+     50.286788
+    ]
+   },
+   "properties": {
+    "post_id": 40125,
+    "post_date": "2026-12-30 13:00",
+    "date": "11-12.2026",
+    "unit": "2 КНГУ, 23 ОШП «Р.У.Г» та 58 ОМПБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.0474347,
      48.26808
     ]
