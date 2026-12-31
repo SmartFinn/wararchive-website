@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     38.485686,
+     48.936677
+    ]
+   },
+   "properties": {
+    "post_id": 40166,
+    "post_date": "2026-12-31 19:02",
+    "date": "19.06.2022",
+    "unit": "4 БрОП «Рубіж», «Old Ironside»"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      35.27084,
      51.6369
     ]
