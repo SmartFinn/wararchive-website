@@ -6,6 +6,102 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     35.27084,
+     51.6369
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.28467,
+     51.68883
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4132,
+     51.59045
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27084,
+     51.6369
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.28467,
+     51.68883
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4132,
+     51.59045
+    ]
+   },
+   "properties": {
+    "post_id": 40160,
+    "post_date": "2026-12-31 12:55",
+    "date": null,
+    "unit": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.85386,
      48.608678
     ]
