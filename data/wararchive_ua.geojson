@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     38.484158,
+     48.936139
+    ]
+   },
+   "properties": {
+    "post_id": 40168,
+    "post_date": "2026-12-31 19:29",
+    "date": "~21.06.2022",
+    "unit": "4 БрОП «Рубіж» "
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      38.485686,
      48.936677
     ]
