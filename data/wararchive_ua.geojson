@@ -6,6 +6,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.85386,
+     48.608678
+    ]
+   },
+   "properties": {
+    "post_id": 40142,
+    "post_date": "2026-12-31 08:04",
+    "date": "12.2026",
+    "unit": "🦁 11 АК, ⚔️ 24 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      36.269211,
      50.286788
     ]
