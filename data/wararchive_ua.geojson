@@ -6,6 +6,54 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     39.087529,
+     48.511876
+    ]
+   },
+   "properties": {
+    "post_id": 40173,
+    "post_date": "2027-01-01 09:32",
+    "date": "12.2026",
+    "unit": "30 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.914829,
+     48.49507
+    ]
+   },
+   "properties": {
+    "post_id": 40173,
+    "post_date": "2027-01-01 09:32",
+    "date": "12.2026",
+    "unit": "30 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.108015,
+     48.524047
+    ]
+   },
+   "properties": {
+    "post_id": 40173,
+    "post_date": "2027-01-01 09:32",
+    "date": "12.2026",
+    "unit": "30 ОМБр"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      38.484158,
      48.936139
     ]
